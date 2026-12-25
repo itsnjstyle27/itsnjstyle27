@@ -148,7 +148,7 @@ and reads scanned reports offline with OCR to track follow-ups nobody should mis
 
 <table>
 <tr>
-<td width="45%" valign="top"><a href="https://digi-sustain-2026.vercel.app"><img src="assets/digi-sustain.png" alt="DIGI-SUSTAIN 2026"></a></td>
+<td width="45%" valign="top"><a href="https://digisustain.iiitm.ac.in"><img src="assets/digi-sustain.png" alt="DIGI-SUSTAIN 2026"></a></td>
 <td valign="top">
 
 ### [DIGI-SUSTAIN 2026](https://github.com/SK8-infi/digi-sustain-2026)
@@ -156,7 +156,7 @@ and reads scanned reports offline with OCR to track follow-ups nobody should mis
 sustainable future. Nine pages covering the call for papers, dates, registration and leadership, with
 all conference content kept in data files so organisers can update it without touching the layout.
 
-Built with [@aayuxsh326](https://github.com/aayuxsh326) and [@SK8-infi](https://github.com/SK8-infi) · [Live site](https://digi-sustain-2026.vercel.app)
+Built with [@aayuxsh326](https://github.com/aayuxsh326) and [@SK8-infi](https://github.com/SK8-infi) · [Live site](https://digisustain.iiitm.ac.in)
 
 `React` `Vite` `Tailwind CSS` `Vercel`
 
@@ -179,7 +179,7 @@ maintainers.
 The others are in Headlamp, Qwik, MDN Web Docs, Nuxt UI, Music Blocks and two AOSSIE projects.
 
 [Every merged pull request](https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged+-user%3Aitsnjstyle27+-user%3ASK8-infi+-user%3Asinghsrijan46&type=pullrequests) ·
-[Notes on earlier contributions](https://github.com/itsnjstyle27/open-source-contributions)
+[The full list, with notes](https://github.com/itsnjstyle27/open-source-contributions)
 
 ---
 
