@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://itsnjstyle27.github.io"><img src="https://img.shields.io/badge/Portfolio-itsnjstyle27.github.io-2EA043?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/neerav-mishra-39a779323"><img src="https://img.shields.io/badge/LinkedIn-Neerav%20Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:itsnjstyle27@gmail.com"><img src="https://img.shields.io/badge/Email-itsnjstyle27%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/ABV--IIITM-Gwalior-1F6FEB?style=for-the-badge" alt="ABV-IIITM Gwalior">
@@ -16,7 +17,7 @@
 
 - 🎓 Student at **ABV-IIITM Gwalior**
 - 🧠 I build **machine-learning systems**: AI agents that verify their answers, recommender evaluation on 26M real logs, satellite mapping of Himalayan glacial lakes
-- 🛠️ I ship **full-stack products** with Next.js, React, Node.js, FastAPI and PostgreSQL
+- 🛠️ I ship **full-stack products** with Next.js, React, Node.js, FastAPI, Go and PostgreSQL
 - 📏 Every project comes with tests and reproducible results, not just a demo
 - 📫 Reach me at **itsnjstyle27@gmail.com**
 
@@ -67,6 +68,7 @@ Landsat and Sentinel-2, scores outburst hazard and simulates the flood downstrea
 
 - **599 lakes** mapped; South Lhonak ranked **3rd of 570** before it burst
 - Water classifier: **0.86 F1** on an independent inventory it never trained on
+- [Live demo](https://itsnjstyle27.github.io/moraine/)
 
 `Python` `LightGBM` `Remote sensing` `React` `MapLibre`
 
@@ -77,6 +79,37 @@ Landsat and Sentinel-2, scores outburst hazard and simulates the flood downstrea
 ## 🌐 Full-stack products
 
 <table>
+<tr>
+<td width="45%" valign="top"><a href="https://github.com/itsnjstyle27/ticketforge"><img src="https://raw.githubusercontent.com/itsnjstyle27/ticketforge/main/docs/screenshots/seat-map.jpg" alt="TicketForge seat map"></a></td>
+<td valign="top">
+
+### [TicketForge](https://github.com/itsnjstyle27/ticketforge)
+**A ticketing platform for on-sale rushes, where exactly one buyer must win each seat.** PostgreSQL row
+locks taken in one global order prevent double-selling and deadlocks. Live seat maps, signed QR tickets,
+and payments confirmed by callback, webhook and a reconciler.
+
+- 200 simultaneous claims on one seat: **exactly 1 winner**
+- 500 overlapping multi-seat requests: **zero deadlocks**
+
+`TypeScript` `Fastify` `React` `PostgreSQL` `Redis` `Socket.IO`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Squirtle](https://github.com/itsnjstyle27/squirtle)
+**10-minute grocery delivery built as 9 Go microservices.** Checkout runs as an orchestrated saga with a
+transactional outbox, idempotency keys and circuit breakers. Customer, store and rider apps sit on top,
+and chaos tests kill the payment service in the middle of a checkout.
+
+- 2,000 buyers racing for 100 units: **100 reserved, 0 oversold**
+- Payment killed mid-checkout: **no double charge**
+
+`Go` `gRPC` `Kafka` `PostgreSQL` `Redis` `Next.js` `OpenTelemetry`
+
+</td>
+</tr>
 <tr>
 <td width="45%" valign="top"><a href="https://github.com/itsnjstyle27/loomcart"><img src="https://raw.githubusercontent.com/itsnjstyle27/loomcart/main/docs/screenshots/recommendations.png" alt="LoomCart"></a></td>
 <td valign="top">
@@ -131,11 +164,20 @@ Built with [@aayuxsh326](https://github.com/aayuxsh326) and [@SK8-infi](https://
 
 ## 🌍 Open source
 
-I contribute fixes to other projects. The pull requests and issues I've opened on
-[mozilla/web-ext](https://github.com/mozilla/web-ext), [Open Collective](https://github.com/opencollective/opencollective)
-and others are collected in one place, each with what I changed and how it ended.
+**54 merged pull requests across 15 repositories** (December 2026), each reviewed by the project's
+maintainers.
 
-➡️ **[open-source-contributions](https://github.com/itsnjstyle27/open-source-contributions)**
+| Project | Merged | What it is |
+|---|---|---|
+| [Kubescape](https://github.com/search?q=org%3Akubescape+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 26 | Kubernetes security scanner and its rules |
+| [PipeCD](https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 7 | Continuous delivery |
+| [SageMath](https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 5 | Mathematics software |
+| [OpenMRS](https://github.com/search?q=org%3Aopenmrs+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 5 | Medical records platform |
+
+The others are in Headlamp, Qwik, MDN Web Docs, Nuxt UI, Music Blocks and two AOSSIE projects.
+
+[Every merged pull request](https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) ·
+[Notes on earlier contributions](https://github.com/itsnjstyle27/open-source-contributions)
 
 ---
 
@@ -145,6 +187,7 @@ and others are collected in one place, each with what I changed and how it ended
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Machine learning**<br>
@@ -179,6 +222,7 @@ and others are collected in one place, each with what I changed and how it ended
 ---
 
 <p align="center">
+  <a href="https://itsnjstyle27.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/neerav-mishra-39a779323">LinkedIn</a> ·
   <a href="mailto:itsnjstyle27@gmail.com">Email</a> ·
   <a href="https://github.com/itsnjstyle27?tab=repositories">All repositories</a>
