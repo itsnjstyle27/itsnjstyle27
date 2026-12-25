@@ -36,7 +36,8 @@ step with a contextual-bandit policy that learns from experience, and has an ind
 check every result. Runs fully offline on its own fine-tuned 22M-parameter language model.
 
 - Tool-choice accuracy on held-out tasks: **89.7% → 100%** after training
-- False "verified" answers on blind prompts: **24.4% → 2.4%**
+- Correct answers on 99 short, everyday questions written before the tuning: **49.5% → 92.9%**
+- Wrong answers marked as verified on those questions: **16.2% → 2.0%**
 
 `Python` `PyTorch` `Transformers` `FastAPI` `React` `TypeScript`
 
@@ -90,6 +91,7 @@ and payments confirmed by callback, webhook and a reconciler.
 
 - 200 simultaneous claims on one seat: **exactly 1 winner**
 - 500 overlapping multi-seat requests: **zero deadlocks**
+- **136 tests**, with the integration and concurrency suites on real PostgreSQL
 
 `TypeScript` `Fastify` `React` `PostgreSQL` `Redis` `Socket.IO`
 
@@ -119,7 +121,7 @@ and chaos tests kill the payment service in the middle of a checkout.
 back office, and a recommender that explains every pick. A/B analytics with significance tests measure
 whether personalisation beats plain popularity.
 
-- **132 automated tests**: 79 unit, 31 integration, 22 end-to-end
+- **154 automated tests**: 86 unit, 46 integration, 22 end-to-end
 
 `Next.js 16` `TypeScript` `PostgreSQL` `Prisma` `Redis` `Docker`
 
@@ -176,7 +178,7 @@ maintainers.
 
 The others are in Headlamp, Qwik, MDN Web Docs, Nuxt UI, Music Blocks and two AOSSIE projects.
 
-[Every merged pull request](https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) ·
+[Every merged pull request](https://github.com/search?q=author%3Aitsnjstyle27+is%3Apr+is%3Amerged+-user%3Aitsnjstyle27+-user%3ASK8-infi+-user%3Asinghsrijan46&type=pullrequests) ·
 [Notes on earlier contributions](https://github.com/itsnjstyle27/open-source-contributions)
 
 ---
