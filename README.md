@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-<a href="https://itsnjstyle27.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>&nbsp;
-<a href="https://itsnjstyle27.github.io/assets/Neerav-Mishra-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" height="36" alt="Resume"></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/neerav-mishra-39a779323"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>&nbsp;
-<a href="mailto:itsnjstyle27@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="36" alt="Email"></picture></a>
+<a href="https://itsnjstyle27.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="32" alt="Portfolio"></picture></a>&nbsp;
+<a href="https://itsnjstyle27.github.io/assets/Neerav-Mishra-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" height="32" alt="Resume"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/neerav-mishra-39a779323"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="32" alt="LinkedIn"></picture></a>&nbsp;
+<a href="mailto:itsnjstyle27@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="32" alt="Email"></picture></a>
 </p>
 
 I'm Neerav, a student at ABV-IIITM Gwalior. I build backend systems and applied machine learning, and I like problems where being almost right isn't enough: selling a seat once, charging a card once, or knowing when an AI answer is wrong. Each number below links to the test or benchmark it came from.
