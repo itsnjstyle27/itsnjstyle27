@@ -166,14 +166,14 @@ Built with [@aayuxsh326](https://github.com/aayuxsh326) and [@SK8-infi](https://
 
 ## 🌍 Open source
 
-**54 merged pull requests across 15 repositories** (December 2026), each reviewed by the project's
+**60 merged pull requests across 15 repositories** (December 2026), each reviewed by the project's
 maintainers.
 
 | Project | Merged | What it is |
 |---|---|---|
 | [Kubescape](https://github.com/search?q=org%3Akubescape+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 26 | Kubernetes security scanner and its rules |
+| [SageMath](https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 11 | Mathematics software |
 | [PipeCD](https://github.com/pipe-cd/pipecd/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 7 | Continuous delivery |
-| [SageMath](https://github.com/sagemath/sage/pulls?q=is%3Apr+author%3Aitsnjstyle27+is%3Amerged) | 5 | Mathematics software |
 | [OpenMRS](https://github.com/search?q=org%3Aopenmrs+author%3Aitsnjstyle27+is%3Apr+is%3Amerged&type=pullrequests) | 5 | Medical records platform |
 
 The others are in Headlamp, Qwik, MDN Web Docs, Nuxt UI, Music Blocks and two AOSSIE projects.
