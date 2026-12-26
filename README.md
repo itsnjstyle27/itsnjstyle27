@@ -1,7 +1,6 @@
 <p align="center">
 <a href="https://itsnjstyle27.github.io"><picture>
-<source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/banner-phone-dark.svg">
-<source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+<source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
 <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
 <img src="assets/banner-light.svg" width="100%" alt="Neerav Mishra. I build software that proves it works. Results from my projects: ticketforge, 200 buyers, 1 seat: 1 winner; loomcart, 154 tests, unit to end-to-end; darkrai, held-out tool choice: 100%; healthsync, 200+ backend tests; squirtle, 2,000 buyers, 100 units: 0 oversold; moraine, lake ranked 3rd of 570 before it burst.">
 </picture></a>
